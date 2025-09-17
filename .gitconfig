@@ -1,0 +1,5 @@
+[user]
+	name = a b
+	email = a.b@gmail.com
+[init]
+	defaultbranch = main
